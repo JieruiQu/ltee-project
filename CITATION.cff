@@ -12,6 +12,7 @@ repository-code: "https://github.com/JieruiQu/ltee-project"
 license: MIT
 version: 1.0.1
 date-released: "2026-11-30"
+doi: "10.5281/zenodo.24671945"
 keywords:
   - reproducibility
   - variant calling
